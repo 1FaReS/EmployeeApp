@@ -4,6 +4,12 @@ A polished offline-first Android employee directory built with Kotlin and Jetpac
 
 Users can browse employees, search the saved directory, favorite teammates, view detailed profiles, and continue using cached content when the network is unavailable.
 
+## APK
+
+Download the debug APK from the repository:
+
+[EmployeeDirectory-debug.apk](artifacts/EmployeeDirectory-debug.apk)
+
 ## What This Project Demonstrates
 
 - Offline-first architecture with Room as the single source of truth
